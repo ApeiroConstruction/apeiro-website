@@ -15,7 +15,7 @@ export const BUSINESS = {
   phoneHref: "tel:+16477837532",
   phoneE164: "+16477837532",
   email: "info@apeiroconstruction.com",
-  hoursDisplay: "Mon–Sat, 9:00 am – 5:00 pm",
+  hoursDisplay: "Mon–Fri, 9:00 am – 3:00 pm",
   /** Google Maps search that finds our Google Business listing (labelled pin). */
   mapsQuery: "Apeiro Construction Inc, 3392 Wonderland Rd S, Bldg 3 Unit 303, London, ON N6L 1J9",
 };

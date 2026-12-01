@@ -99,7 +99,7 @@ export default function ContactPage() {
                 }
               >
                 <span style={{ fontSize: 17 }}>
-                  Monday to Saturday, 9:00 am – 5:00 pm
+                  Monday to Friday, 9:00 am – 3:00 pm
                   <br />
                   Sunday, closed
                 </span>
