@@ -3,7 +3,7 @@
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.apeiroconstruction.com").replace(/\/$/, "");
 
 export const BUSINESS = {
-  name: "Apeiro Construction Inc.",
+  name: "Apeiro Construction Corp.",
   shortName: "Apeiro Construction",
   street: "3392 Wonderland Road South, Building 3, Unit 303",
   city: "London",

@@ -45,7 +45,7 @@ export default function Footer() {
             </ul>
           </nav>
         </div>
-        <div className="ftr-copy">© {new Date().getFullYear()} Apeiro Construction Inc.</div>
+        <div className="ftr-copy">© {new Date().getFullYear()} Apeiro Construction Corp.</div>
       </div>
       <BackToTop />
     </footer>

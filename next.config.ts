@@ -33,9 +33,15 @@ const isProduction = siteEnv
 const previewPassword = siteEnv === "prelaunch" ? (process.env.PREVIEW_PASSWORD || "").trim() : "";
 const previewPasswordHash = previewPassword ? createHash("sha256").update(previewPassword).digest("hex") : "";
 
+// Staff password for the internal /email-signature page (see src/middleware.ts). Set
+// SIGNATURE_PASSWORD in Netlify; only its SHA-256 hash is built into the site. If it is not
+// set, the page stays locked for everyone.
+const signaturePassword = (process.env.SIGNATURE_PASSWORD || "").trim();
+const signaturePasswordHash = signaturePassword ? createHash("sha256").update(signaturePassword).digest("hex") : "";
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
-  env: { PREVIEW_PASSWORD_SHA256: previewPasswordHash },
+  env: { PREVIEW_PASSWORD_SHA256: previewPasswordHash, SIGNATURE_PASSWORD_SHA256: signaturePasswordHash },
   // Inline the (small) stylesheet into each page so it doesn't block the first paint.
   experimental: { inlineCss: true },
   images: {

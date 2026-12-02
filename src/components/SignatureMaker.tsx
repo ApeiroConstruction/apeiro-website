@@ -109,7 +109,7 @@ export default function SignatureMaker() {
                   <td style={{ verticalAlign: "top", borderLeft: "3px solid #E00000", paddingLeft: 16, fontSize: 13, lineHeight: "20px" }}>
                     <div style={{ fontSize: 16, fontWeight: "bold", color: DARK }}>{name}</div>
                     <div style={{ color: RED, fontWeight: "bold" }}>{title}</div>
-                    <div style={{ color: DARK }}>Apeiro Construction Inc.</div>
+                    <div style={{ color: DARK }}>Apeiro Construction Corp.</div>
                     {phone && (
                       <div>
                         <a href={telHref(phone)} style={{ color: DARK, textDecoration: "none" }}>
