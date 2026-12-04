@@ -9,7 +9,7 @@ import { BUSINESS, ROUTES } from "@/lib/site";
 export const metadata = pageMeta({
   title: "Contact Apeiro Construction | London, ON",
   description:
-    "Talk to our team about your next commercial, institutional or civil project. Call (647) 783-7532, email us or visit our London, Ontario office.",
+    "Talk to our team about your next commercial, institutional or civil project. Call (647) 567-5309, email us or visit our London, Ontario office.",
   path: ROUTES.contact,
 });
 

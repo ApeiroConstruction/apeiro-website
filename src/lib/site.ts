@@ -11,9 +11,9 @@ export const BUSINESS = {
   regionLong: "Ontario",
   postal: "N6L 1J9",
   country: "CA",
-  phoneDisplay: "(647) 783-7532",
-  phoneHref: "tel:+16477837532",
-  phoneE164: "+16477837532",
+  phoneDisplay: "(647) 567-5309",
+  phoneHref: "tel:+16475675309",
+  phoneE164: "+16475675309",
   email: "info@apeiroconstruction.com",
   hoursDisplay: "Mon–Fri, 9:00 am – 3:00 pm",
   /** Google Maps search that finds our Google Business listing (labelled pin). */
